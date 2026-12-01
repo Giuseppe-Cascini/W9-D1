@@ -6,13 +6,14 @@ function App() {
 
   return (
     <>
+    <div className='container'>
      <Button text="Sono un button"/>
-     <Image src= "/reactLogo.png" alt= "Logo React"/>
+     <Image src= "/img/reactLogo.png" alt= "Logo React"/>
 
-     <Image src= "/webDev.png" alt= "Logo Web Dev"/>
+     <Image src= "/img/webDev.png" alt= "Logo Web Dev"/>
      <Button text="Sono un nuovo button, sto altrove"/>
      
-
+    </div>
     </>
   )
 }
